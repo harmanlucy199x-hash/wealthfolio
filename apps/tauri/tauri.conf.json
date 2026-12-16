@@ -19,7 +19,7 @@
     ],
     "copyright": "Vietfolio",
     "category": "public.app-category.finance",
-    "createUpdaterArtifacts": "v1Compatible",
+    "createUpdaterArtifacts": false,
     "iOS": {
       "bundleVersion": "1",
       "developmentTeam": "DYDJ2RNL5H",
