@@ -17,7 +17,7 @@
       "icons/icon.icns",
       "icons/icon.ico"
     ],
-    "copyright": "2026 Teymz Inc.",
+    "copyright": "Vietfolio",
     "category": "public.app-category.finance",
     "createUpdaterArtifacts": "v1Compatible",
     "iOS": {
@@ -39,28 +39,55 @@
       }
     }
   },
-  "productName": "Wealthfolio",
-  "mainBinaryName": "Wealthfolio",
+  "productName": "Vietfolio",
+  "mainBinaryName": "Vietfolio",
   "version": "3.13.1",
-  "identifier": "com.teymz.wealthfolio",
+  "identifier": "com.vietfolio.desktop",
   "plugins": {
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDY0RjI4MkRFOUYwRDM3N0QKUldSOU53MmYzb0x5WlBySmErU21wcjVHZFNtMW9zdGcyZTBBRWpVcHRDMkoyKzF1bkQ1VmdKbkYK",
-      "endpoints": ["https://wealthfolio.app/releases/{{target}}/{{arch}}/{{current_version}}"],
+      "endpoints": [
+        "https://wealthfolio.app/releases/{{target}}/{{arch}}/{{current_version}}"
+      ],
       "windows": {
         "installMode": "passive"
       }
     },
     "deep-link": {
       "mobile": [
-        { "scheme": ["wealthfolio"], "appLink": false },
-        { "scheme": ["https"], "host": "connect.wealthfolio.app", "pathPrefix": ["/deeplink"] },
-        { "scheme": ["https"], "host": "connect-staging.wealthfolio.app", "pathPrefix": ["/deeplink"] }
+        {
+          "scheme": [
+            "wealthfolio"
+          ],
+          "appLink": false
+        },
+        {
+          "scheme": [
+            "https"
+          ],
+          "host": "connect.wealthfolio.app",
+          "pathPrefix": [
+            "/deeplink"
+          ]
+        },
+        {
+          "scheme": [
+            "https"
+          ],
+          "host": "connect-staging.wealthfolio.app",
+          "pathPrefix": [
+            "/deeplink"
+          ]
+        }
       ],
       "desktop": {
-        "schemes": ["wealthfolio"]
+        "schemes": [
+          "wealthfolio"
+        ]
       },
-      "schemes": ["wealthfolio"]
+      "schemes": [
+        "wealthfolio"
+      ]
     }
   },
   "app": {
@@ -72,10 +99,10 @@
         "dragDropEnabled": false,
         "fullscreen": false,
         "resizable": true,
-        "theme": "Light",
+        "theme": "Dark",
         "titleBarStyle": "Overlay",
         "hiddenTitle": true,
-        "title": "Wealthfolio",
+        "title": "Vietfolio",
         "width": 1440,
         "height": 960
       }
